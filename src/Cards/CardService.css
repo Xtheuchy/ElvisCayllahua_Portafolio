@@ -1,0 +1,72 @@
+.card-service {
+  position: relative;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s8) var(--s6);
+  width: 100%;
+  max-width: 310px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
+}
+.card-service:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Big transparent number */
+.cs-num {
+  position: absolute;
+  top: var(--s4);
+  right: var(--s6);
+  font-family: var(--font-display);
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.06;
+  letter-spacing: -0.04em;
+  user-select: none;
+  pointer-events: none;
+}
+.card-service:hover .cs-num { opacity: 0.12; transition: opacity var(--t-med); }
+
+.cs-icon-wrap {
+  width: 48px; height: 48px;
+  background: var(--accent-dim);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  transition: background var(--t-fast);
+}
+.card-service:hover .cs-icon-wrap { background: rgba(var(--accent-rgb), 0.2); }
+.cs-icon-wrap i { font-size: 1.3rem; color: var(--accent); }
+
+.cs-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--text-1);
+  letter-spacing: -0.02em;
+}
+.cs-desc {
+  font-size: var(--text-sm);
+  color: var(--text-2);
+  line-height: 1.75;
+  flex: 1;
+}
+
+/* Bottom accent line */
+.cs-line {
+  height: 2px;
+  background: linear-gradient(to right, var(--accent), transparent);
+  border-radius: 1px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--t-med);
+}
+.card-service:hover .cs-line { transform: scaleX(1); }

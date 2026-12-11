@@ -1,0 +1,71 @@
+.card-skill {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: 0.85rem 1rem;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  min-width: 190px;
+  flex: 1 1 190px;
+  max-width: 100%;
+  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
+}
+.card-skill:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.cs-icon {
+  width: 42px; height: 42px;
+  background: var(--bg-2);
+  border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  padding: 7px;
+}
+.cs-icon img { width: 100%; height: 100%; object-fit: contain; }
+
+.cs-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  min-width: 0;
+}
+
+.cs-name {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Level badges — no percentage, no bar (best practice) */
+.cs-badge {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-radius: var(--r-full);
+  width: fit-content;
+}
+.lvl-avanzado {
+  color: #4da6ff;
+  background: rgba(77, 166, 255, 0.12);
+  border: 1px solid rgba(77, 166, 255, 0.3);
+}
+.lvl-intermedio {
+  color: #60c0f0;
+  background: rgba(96, 192, 240, 0.10);
+  border: 1px solid rgba(96, 192, 240, 0.28);
+}
+.lvl-principiante {
+  color: #94a3b8;
+  background: rgba(148, 163, 184, 0.10);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
