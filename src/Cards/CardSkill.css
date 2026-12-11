@@ -6,26 +6,28 @@
   background: var(--bg-3);
   border: 1px solid var(--border);
   border-radius: var(--r-md);
-  min-width: 190px;
-  flex: 1 1 190px;
-  max-width: 100%;
+  min-width: 0;
   transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
 }
 .card-skill:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: var(--border-accent);
   box-shadow: var(--shadow-md);
 }
 
 .cs-icon {
-  width: 42px; height: 42px;
+  width: 42px;
+  height: 42px;
   background: var(--bg-2);
   border-radius: var(--r-sm);
-  display: flex; align-items: center; justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
   padding: 7px;
 }
 .cs-icon img { width: 100%; height: 100%; object-fit: contain; }
+.cs-icon svg { width: 24px; height: 24px; flex-shrink: 0; }
 
 .cs-info {
   display: flex;
@@ -46,10 +48,10 @@
 /* Level badges — no percentage, no bar (best practice) */
 .cs-badge {
   display: inline-block;
-  padding: 0.12rem 0.55rem;
-  font-size: 0.6rem;
+  padding: 0.14rem 0.55rem;
+  font-size: 0.62rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   border-radius: var(--r-full);
   width: fit-content;
@@ -65,7 +67,38 @@
   border: 1px solid rgba(96, 192, 240, 0.28);
 }
 .lvl-principiante {
-  color: #94a3b8;
-  background: rgba(148, 163, 184, 0.10);
-  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #a8b5c8;
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+[data-theme="light"] .lvl-avanzado {
+  color: #1644b8;
+  background: rgba(22, 68, 184, 0.10);
+  border-color: rgba(22, 68, 184, 0.28);
+}
+[data-theme="light"] .lvl-intermedio {
+  color: #0e5a8a;
+  background: rgba(14, 90, 138, 0.10);
+  border-color: rgba(14, 90, 138, 0.28);
+}
+[data-theme="light"] .lvl-principiante {
+  color: #475569;
+  background: rgba(71, 85, 105, 0.10);
+  border-color: rgba(71, 85, 105, 0.25);
+}
+
+@media (max-width: 480px) {
+  .card-skill {
+    padding: 0.7rem 0.75rem;
+    gap: 0.6rem;
+  }
+  .cs-icon {
+    width: 36px;
+    height: 36px;
+    padding: 6px;
+  }
+  .cs-icon svg { width: 20px; height: 20px; }
+  .cs-name { font-size: 0.82rem; }
+  .cs-badge { font-size: 0.56rem; padding: 0.12rem 0.45rem; }
 }

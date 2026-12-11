@@ -1,0 +1,17 @@
+{
+  "name": "Elvis Cayllahua (TheUchy) — Desarrollador Web Full-Stack",
+  "short_name": "TheUchy",
+  "description": "Portafolio de Elvis Cayllahua (TheUchy), desarrollador web Full-Stack especializado en React, Spring Boot, Java y Python.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080e",
+  "theme_color": "#07080e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

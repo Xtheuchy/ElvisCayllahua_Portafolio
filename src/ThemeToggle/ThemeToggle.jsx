@@ -2,9 +2,12 @@ import { useState, useEffect } from 'react'
 import './ThemeToggle.css'
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState(
-    () => document.documentElement.getAttribute('data-theme') || 'dark'
-  )
+  const [theme, setTheme] = useState('dark')
+
+  useEffect(() => {
+    const current = document.documentElement.getAttribute('data-theme') || 'dark'
+    setTheme(current)
+  }, [])
 
   const toggle = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
@@ -15,9 +18,11 @@ export function ThemeToggle() {
 
   return (
     <button
+      type="button"
       id="theme-toggle-btn"
       className={`theme-toggle ${theme}`}
       onClick={toggle}
+      aria-pressed={theme === 'light'}
       aria-label={`Cambiar a modo ${theme === 'dark' ? 'claro' : 'oscuro'}`}
       title={`Modo ${theme === 'dark' ? 'claro' : 'oscuro'}`}
     >

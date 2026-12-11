@@ -1,9 +1,9 @@
-import project_1    from "./../assets/image_projects/project_1.webp"
-import Cards        from "./../assets/image_projects/Cards.webp"
+import project_1      from "./../assets/image_projects/project_1.webp"
+import Cards          from "./../assets/image_projects/Cards.webp"
 import clon_instagram from "./../assets/image_projects/clon_instagram.webp"
-import formulario   from "./../assets/image_projects/formulario.webp"
-import naruto       from "./../assets/image_projects/naruto.webp"
-import Photography  from "./../assets/image_projects/Photography.webp"
+import formulario     from "./../assets/image_projects/formulario.webp"
+import naruto         from "./../assets/image_projects/naruto.webp"
+import Photography    from "./../assets/image_projects/Photography.webp"
 import "./Projects.css"
 import { CardProject } from "../Cards/CardProject"
 
@@ -60,11 +60,11 @@ const projects = [
 
 export function Projects() {
   return (
-    <section id="Proyectos" className="projects-section">
+    <section id="Proyectos" className="projects-section" aria-labelledby="proyectos-heading">
       <header className="projects-header reveal">
         <span className="section-label">Trabajo reciente</span>
-        <h2 className="section-heading">Mis <em>proyectos</em></h2>
-        <p className="section-sub">Una selección de proyectos que muestran mi evolución como desarrollador.</p>
+        <h2 id="proyectos-heading" className="section-heading">Mis <em>proyectos</em></h2>
+        <p className="section-sub">Una selección de proyectos que muestran mi evolución como desarrollador web.</p>
       </header>
       <div className="projects-grid">
         {projects.map((p, i) => (

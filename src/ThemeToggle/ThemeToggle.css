@@ -1,20 +1,31 @@
 .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  min-height: 44px;
   background: none;
-  border: 1px solid var(--border);
+  border: none;
+  padding: 6px 2px;
   border-radius: var(--r-full);
-  padding: 3px;
-  transition: border-color var(--t-fast);
+  transition: transform var(--t-fast);
 }
-.theme-toggle:hover { border-color: var(--border-accent); }
+.theme-toggle:active {
+  transform: scale(0.95);
+}
 
 .toggle-track {
   display: flex;
-  width: 48px;
-  height: 26px;
+  width: 50px;
+  height: 28px;
   background: var(--bg-3);
+  border: 1px solid var(--border);
   border-radius: var(--r-full);
   position: relative;
-  transition: background var(--t-med);
+  transition: background var(--t-med), border-color var(--t-fast);
+}
+.theme-toggle:hover .toggle-track {
+  border-color: var(--border-accent);
 }
 
 .toggle-thumb {

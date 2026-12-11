@@ -5,7 +5,7 @@
   border-radius: var(--r-lg);
   padding: var(--s8) var(--s6);
   width: 100%;
-  max-width: 310px;
+  height: 100%;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -13,7 +13,7 @@
   transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
 }
 .card-service:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px);
   border-color: var(--border-accent);
   box-shadow: var(--shadow-lg);
 }
@@ -24,7 +24,7 @@
   top: var(--s4);
   right: var(--s6);
   font-family: var(--font-display);
-  font-size: 5rem;
+  font-size: 4.5rem;
   font-weight: 800;
   line-height: 1;
   color: var(--accent);
@@ -32,6 +32,9 @@
   letter-spacing: -0.04em;
   user-select: none;
   pointer-events: none;
+}
+.cs-num::before {
+  content: attr(data-num);
 }
 .card-service:hover .cs-num { opacity: 0.12; transition: opacity var(--t-med); }
 
@@ -44,19 +47,21 @@
   transition: background var(--t-fast);
 }
 .card-service:hover .cs-icon-wrap { background: rgba(var(--accent-rgb), 0.2); }
-.cs-icon-wrap i { font-size: 1.3rem; color: var(--accent); }
+.cs-icon-wrap i,
+.cs-icon-wrap svg { font-size: 1.3rem; width: 1.3rem; height: 1.3rem; color: var(--accent); }
 
 .cs-title {
   font-family: var(--font-display);
   font-size: var(--text-xl);
   font-weight: 800;
+  line-height: 1.2;
   color: var(--text-1);
   letter-spacing: -0.02em;
 }
 .cs-desc {
-  font-size: var(--text-sm);
+  font-size: 0.94rem;
   color: var(--text-2);
-  line-height: 1.75;
+  line-height: 1.72;
   flex: 1;
 }
 
@@ -70,3 +75,7 @@
   transition: transform var(--t-med);
 }
 .card-service:hover .cs-line { transform: scaleX(1); }
+
+@media (max-width: 480px) {
+  .card-service { padding: var(--s6); }
+}

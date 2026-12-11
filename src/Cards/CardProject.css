@@ -1,30 +1,29 @@
 .card-project {
+  width: 100%;
   background: var(--bg-2);
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  height: 100%;          /* llena toda la celda del grid */
+  height: 100%;
   transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
 }
 .card-project:hover {
-  transform: translateY(-5px);
+  transform: translateY(-4px);
   border-color: var(--border-accent);
   box-shadow: var(--shadow-lg);
 }
 
-/* ── Thumbnail: altura fija, imagen cubre todo ── */
+/* ── Thumbnail: relación 16:9 consistente sin deformación ── */
 .cp-thumb {
   position: relative;
-  height: 200px;         /* fija para todas las cards */
-  flex-shrink: 0;        /* nunca se encoge */
+  aspect-ratio: 16 / 9;
+  flex-shrink: 0;
   overflow: hidden;
-  margin: 0;             /* reset figure margin del navegador */
-  width: 100%;           /* asegurar ancho completo */
-}
-.card-project--featured .cp-thumb {
-  height: 220px;         /* un poco más alta en la card destacada */
+  margin: 0;
+  width: 100%;
+  background: var(--bg-3);
 }
 
 .cp-thumb img {
@@ -34,74 +33,54 @@
   display: block;
   transition: transform var(--t-slow);
 }
-.card-project:hover .cp-thumb img { transform: scale(1.06); }
+.card-project:hover .cp-thumb img { transform: scale(1.04); }
 
 .cp-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.55));
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 48%, rgba(7, 8, 14, 0.5));
   pointer-events: none;
 }
 
-/* ── Body: ocupa el espacio restante ── */
+/* ── Body: respiración clara sin scrollbars internos ── */
 .cp-body {
-  padding: var(--s5, 1.25rem) var(--s6);
+  padding: 1.35rem var(--s6) var(--s6);
   display: flex;
   flex-direction: column;
-  gap: var(--s2);
-  flex: 1;               /* crece para llenar el espacio */
-  overflow: hidden;      /* evita desbordamiento general */
+  gap: var(--s3);
+  flex: 1;
 }
 
 .cp-name {
   font-family: var(--font-display);
-  font-size: var(--text-lg);
+  font-size: var(--text-xl);
   font-weight: 800;
+  line-height: 1.2;
   color: var(--text-1);
   letter-spacing: -0.02em;
   overflow-wrap: break-word;
-  word-break: break-word;
-  flex-shrink: 0;
 }
 
 .cp-desc {
-  font-size: var(--text-sm);
+  font-size: 0.92rem;
   color: var(--text-2);
-  line-height: 1.65;
-  flex: 1;               /* ocupa el espacio disponible */
-  overflow-y: auto;      /* permite scroll si el texto es muy largo */
-  padding-right: var(--s1);
-  margin-bottom: var(--s2);
-  /* Estilo premium de scrollbar interno */
-  scrollbar-width: thin;
-  scrollbar-color: var(--border-accent) transparent;
-}
-.cp-desc::-webkit-scrollbar {
-  width: 4px;
-}
-.cp-desc::-webkit-scrollbar-track {
-  background: transparent;
-}
-.cp-desc::-webkit-scrollbar-thumb {
-  background-color: var(--border);
-  border-radius: 2px;
-}
-.card-project:hover .cp-desc::-webkit-scrollbar-thumb {
-  background-color: var(--border-accent);
+  line-height: 1.68;
+  flex: 1;
 }
 
 .cp-techs {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--s1);
-  margin-top: auto;      /* se queda siempre arriba de los links */
-  flex-shrink: 0;
+  gap: 0.4rem;
+  margin-top: var(--s2);
+  padding: 0;
 }
 
 .cp-tag {
-  padding: 0.18rem 0.6rem;
-  font-size: var(--text-xs);
+  padding: 0.24rem 0.65rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--accent);
   background: var(--accent-dim);
@@ -112,33 +91,50 @@
 
 .cp-links {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--s2);
   flex-shrink: 0;
-  padding-top: var(--s2);
+  margin-top: var(--s2);
+  padding-top: var(--s3);
   border-top: 1px solid var(--border);
 }
 
 .cp-link {
   display: inline-flex;
   align-items: center;
-  gap: var(--s1);
-  padding: 0.4rem 0.85rem;
+  justify-content: center;
+  gap: var(--s2);
+  padding: 0.55rem 1rem;
   font-size: var(--text-xs);
   font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   border-radius: var(--r-sm);
-  transition: background var(--t-fast), color var(--t-fast), transform var(--t-fast);
-  min-height: 36px;      /* ui-ux-pro-max: touch target mínimo */
+  transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast), transform var(--t-fast);
+  min-height: 44px;
 }
 .cp-link:hover { transform: translateY(-1px); }
+.cp-link:active { transform: translateY(0) scale(0.98); }
 
 .cp-link--code {
-  color: var(--text-2);
+  color: var(--text-1);
   border: 1px solid var(--border);
+  background: var(--bg-3);
 }
-.cp-link--code:hover { background: var(--bg-3); color: var(--text-1); }
+.cp-link--code:hover {
+  border-color: var(--border-accent);
+  background: var(--accent-dim);
+  color: var(--accent);
+}
 
 .cp-link--demo {
   color: var(--on-accent);
   background: var(--accent);
 }
 .cp-link--demo:hover { background: var(--accent-hover); }
+
+@media (max-width: 480px) {
+  .cp-body { padding: var(--s4); gap: var(--s3); }
+  .cp-name { font-size: var(--text-lg); }
+  .cp-link { flex: 1 1 auto; }
+}

@@ -1,11 +1,12 @@
 import mi_perfil from '../assets/mi_perfil.webp'
+import { Icon } from '../components/Icon'
 import './About.css'
 
 const socials = [
-  { href: 'https://github.com/Xtheuchy',          icon: 'fa-brands fa-github',     label: 'GitHub — @Xtheuchy' },
-  { href: 'https://www.youtube.com/@XTHEUCHYX',   icon: 'fa-brands fa-youtube',    label: 'YouTube — @XTHEUCHYX' },
-  { href: 'https://www.tiktok.com/@xtheuchy',     icon: 'fa-brands fa-tiktok',     label: 'TikTok — @xtheuchy' },
-  { href: 'https://www.facebook.com/@XTHEUCHYX',  icon: 'fa-brands fa-facebook-f', label: 'Facebook — @XTHEUCHYX' },
+  { href: 'https://github.com/Xtheuchy',         icon: 'github',   label: 'GitHub — TheUchy' },
+  { href: 'https://www.youtube.com/@XTHEUCHYX',  icon: 'youtube',  label: 'YouTube — TheUchy' },
+  { href: 'https://www.tiktok.com/@xtheuchy',    icon: 'tiktok',   label: 'TikTok — TheUchy' },
+  { href: 'https://www.facebook.com/@XTHEUCHYX', icon: 'facebook', label: 'Facebook — TheUchy' },
 ]
 
 const chips = [
@@ -16,11 +17,18 @@ const chips = [
 
 export function About() {
   return (
-    <section id="About" className="about-section">
+    <section id="About" className="about-section" aria-labelledby="sobre-mi-heading">
       {/* Image col */}
       <div className="about-img-col reveal">
         <figure className="about-img-frame">
-          <img src={mi_perfil} alt="Elvis Victor Cayllahua Condori — XTheUchyX" />
+          <img
+            src={mi_perfil}
+            alt="Foto de perfil de Elvis Victor Cayllahua Condori (TheUchy), desarrollador web"
+            width={290}
+            height={387}
+            loading="lazy"
+            decoding="async"
+          />
           <div className="about-img-deco tl" aria-hidden="true" />
           <div className="about-img-deco br" aria-hidden="true" />
         </figure>
@@ -37,18 +45,18 @@ export function About() {
       {/* Content col */}
       <div className="about-content reveal reveal-delay-2">
         <span className="section-label">Conóceme</span>
-        <h2 className="section-heading">Sobre <em>mí</em></h2>
+        <h2 id="sobre-mi-heading" className="section-heading">Sobre <em>mí</em></h2>
 
         <article className="about-text">
           <p>
             Soy <strong>Elvis Victor Cayllahua Condori</strong>, conocido en el entorno digital como{' '}
-            <strong className="accent-text">XTheUchyX</strong>. Actualmente curso el quinto ciclo de{' '}
+            <strong className="accent-text">TheUchy</strong>. Actualmente curso el quinto ciclo de{' '}
             <strong>Gestión de Sistemas de Información</strong> en Zegel.
           </p>
           <p>
-            Me enfoco en el desarrollo de software con un fuerte interés en el backend utilizando{' '}
+            Me enfoco en el desarrollo web y de software con un fuerte interés en el backend utilizando{' '}
             <strong>Spring Boot</strong> y <strong>Python</strong>. También construyo interfaces web con{' '}
-            React y Angular, y exploro el desarrollo móvil multiplataforma con{' '}
+            <strong>React</strong> y Angular, y exploro el desarrollo móvil multiplataforma con{' '}
             <strong>React Native</strong> y Kotlin.
           </p>
           <p>
@@ -68,10 +76,10 @@ export function About() {
           <ul className="socials-list" aria-label="Redes sociales">
             {socials.map(s => (
               <li key={s.label}>
-                <a href={s.href} target="_blank" rel="noopener noreferrer"
+                <a href={s.href} target="_blank" rel="noopener noreferrer me"
                    id={`social-link-${s.label.split(' ')[0].toLowerCase()}`}
                    className="social-link" aria-label={s.label}>
-                  <i className={s.icon} aria-hidden="true" />
+                  <Icon name={s.icon} size={18} />
                 </a>
               </li>
             ))}
