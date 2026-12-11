@@ -123,7 +123,7 @@ export function Header() {
               )
             })}
             <li className="nav-mobile-cta-item">
-              <a href="mailto:elviscayllahua@gmail.com" className="nav-cta nav-cta--mobile" onClick={() => setMenuOpen(false)}>
+              <a href="mailto:elviscayllahuacondori@gmail.com" className="nav-cta nav-cta--mobile" onClick={() => setMenuOpen(false)}>
                 Contactar
               </a>
             </li>
@@ -131,7 +131,7 @@ export function Header() {
 
           <div className="nav-right">
             <ThemeToggle />
-            <a href="mailto:elviscayllahua@gmail.com" className="nav-cta nav-cta--desktop" id="nav-contactar">
+            <a href="mailto:elviscayllahuacondori@gmail.com" className="nav-cta nav-cta--desktop" id="nav-contactar">
               Contactar
             </a>
             <button
@@ -183,7 +183,7 @@ export function Header() {
           </div>
 
           <dl className="hero-stats">
-            {[['5to', 'Ciclo · Zegel'], ['5+', 'Sistemas creados'], ['2', 'Plataformas de contenido']].map(([v, l]) => (
+            {[['6to', 'Ciclo · Zegel'], ['5+', 'Sistemas creados'], ['2', 'Plataformas de contenido']].map(([v, l]) => (
               <div className="hero-stat" key={l}>
                 <dt className="stat-val">{v}</dt>
                 <dd className="stat-lbl">{l}</dd>

@@ -3,14 +3,14 @@ import { Icon } from '../components/Icon'
 import './About.css'
 
 const socials = [
-  { href: 'https://github.com/Xtheuchy',         icon: 'github',   label: 'GitHub — TheUchy' },
+  { href: 'https://github.com/theuchy',          icon: 'github',   label: 'GitHub — TheUchy' },
   { href: 'https://www.youtube.com/@theuchy',    icon: 'youtube',  label: 'YouTube — TheUchy' },
   { href: 'https://www.tiktok.com/@xtheuchy',    icon: 'tiktok',   label: 'TikTok — TheUchy' },
   { href: 'https://www.facebook.com/@XTHEUCHYX', icon: 'facebook', label: 'Facebook — TheUchy' },
 ]
 
 const chips = [
-  { val: '5to', lbl: 'Ciclo · Zegel' },
+  { val: '6to', lbl: 'Ciclo · Zegel' },
   { val: '5+',  lbl: 'Sistemas' },
   { val: '2',   lbl: 'Canales tech' },
 ]
@@ -50,7 +50,7 @@ export function About() {
         <article className="about-text">
           <p>
             Soy <strong>Elvis Victor Cayllahua Condori</strong>, conocido en el entorno digital como{' '}
-            <strong className="accent-text">TheUchy</strong>. Actualmente curso el quinto ciclo de{' '}
+            <strong className="accent-text">TheUchy</strong>. Actualmente curso el sexto ciclo de{' '}
             <strong>Gestión de Sistemas de Información</strong> en Zegel.
           </p>
           <p>
@@ -86,7 +86,7 @@ export function About() {
           </ul>
         </div>
 
-        <a href="mailto:elviscayllahua@gmail.com" className="btn-primary" id="about-email">
+        <a href="mailto:elviscayllahuacondori@gmail.com" className="btn-primary" id="about-email">
           Enviarme un mensaje
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>

@@ -13,7 +13,7 @@ const projects = [
     img: project_1, name: "Aseo360",
     desc: "Sistema de ventas e inventario para negocios. Gestión de productos, clientes, ventas y reportes. Backend con Spring Boot y base de datos PostgreSQL.",
     techs: ["Spring Boot", "Java", "PostgreSQL", "React"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
   {
@@ -21,7 +21,7 @@ const projects = [
     img: Cards, name: "EduCoin",
     desc: "Plataforma educativa con sistema de recompensas en monedas digitales. Gestión de usuarios con roles (Docente/Alumno/Admin) y autenticación JWT.",
     techs: ["Spring Boot", "Java", "PostgreSQL"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     img: clon_instagram, name: "HeroGoen",
     desc: "Asistente personal de IA. Integración con modelos de lenguaje para respuestas contextuales y gestión de tareas personales.",
     techs: ["Python", "React", "API IA"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
   {
@@ -37,7 +37,7 @@ const projects = [
     img: formulario, name: "SGT — Torneos de Robótica",
     desc: "Sistema de Gestión de Torneos de Robótica. Registro de equipos, brackets automáticos, resultados en tiempo real y panel de administración.",
     techs: ["Spring Boot", "Java", "MySQL", "React"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
   {
@@ -45,7 +45,7 @@ const projects = [
     img: naruto, name: "Aplicación Ganadería",
     desc: "App móvil para gestión ganadera. Control de animales, salud, reproducción, vacunaciones y alertas automatizadas. Arquitectura offline-first con SQLite.",
     techs: ["React Native", "SQLite", "Node.js"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
   {
@@ -53,7 +53,7 @@ const projects = [
     img: Photography, name: "Photography Portfolio",
     desc: "Portafolio fotográfico minimalista con galería editorial. Diseño responsive centrado en la imagen como protagonista.",
     techs: ["HTML", "CSS"],
-    github: "https://github.com/Xtheuchy",
+    github: "https://github.com/theuchy",
     demo: null,
   },
 ]
