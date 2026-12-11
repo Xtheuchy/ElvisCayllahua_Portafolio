@@ -4,7 +4,7 @@ import './About.css'
 
 const socials = [
   { href: 'https://github.com/Xtheuchy',         icon: 'github',   label: 'GitHub — TheUchy' },
-  { href: 'https://www.youtube.com/@XTHEUCHYX',  icon: 'youtube',  label: 'YouTube — TheUchy' },
+  { href: 'https://www.youtube.com/@theuchy',    icon: 'youtube',  label: 'YouTube — TheUchy' },
   { href: 'https://www.tiktok.com/@xtheuchy',    icon: 'tiktok',   label: 'TikTok — TheUchy' },
   { href: 'https://www.facebook.com/@XTHEUCHYX', icon: 'facebook', label: 'Facebook — TheUchy' },
 ]

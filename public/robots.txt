@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xtheuchyx.vercel.app/sitemap.xml
+Sitemap: https://theuchy.vercel.app/sitemap.xml
