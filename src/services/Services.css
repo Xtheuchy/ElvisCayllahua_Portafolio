@@ -1,0 +1,25 @@
+.services-section {
+  background: var(--bg-2);
+  padding: var(--s24) var(--s16);
+  border-top: 1px solid var(--border);
+}
+.services-header {
+  margin: 0 auto var(--s10);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s4);
+}
+
+@media (max-width: 768px) {
+  .services-section { padding: var(--s16) var(--s8); }
+}
+@media (max-width: 480px) {
+  .services-section { padding: var(--s16) var(--s4); }
+}
